@@ -1,0 +1,300 @@
+/* MenuPlanner.css */
+
+* {
+  box-sizing: border-box;
+}
+
+.menu-planner-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fef7ed 0%, #fef3e2 100%);
+  padding: 1rem;
+}
+
+.menu-planner-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Styles */
+.menu-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.header-icon {
+  color: #ea580c;
+}
+
+.menu-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #374151;
+  margin: 0;
+}
+
+.header-subtitle {
+  color: #6b7280;
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+/* Ingredients Section */
+.ingredients-section {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.ingredients-section > div:first-child {
+  padding: 1.5rem;
+  background: linear-gradient(90deg, #fef2f2 0%, #fef7ed 100%);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ingredients-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.warning-icon {
+  color: #ef4444;
+}
+
+.ingredients-header h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #374151;
+  margin: 0;
+}
+
+.ingredients-input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.5rem;
+  resize: none;
+  height: 5rem;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.ingredients-input:focus {
+  outline: none;
+  border-color: #f87171;
+  box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.1);
+}
+
+.ingredients-help {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0.5rem 0 0 0;
+}
+
+/* Menu Table Container */
+.menu-table-container {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.menu-table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+}
+
+.table-header {
+  background: linear-gradient(90deg, #f97316 0%, #f59e0b 100%);
+}
+
+.meal-header,
+.day-header {
+  padding: 1rem;
+  color: white;
+  font-weight: 600;
+  text-align: left;
+}
+
+.day-header {
+  text-align: center;
+  min-width: 140px;
+}
+
+.meal-row.even {
+  background-color: #fef3e2;
+}
+
+.meal-row.odd {
+  background-color: #fef7ed;
+}
+
+.meal-label {
+  padding: 1rem;
+  font-weight: 600;
+  color: #374151;
+  background: linear-gradient(90deg, #fed7aa 0%, #fde68a 100%);
+}
+
+.meal-cell {
+  padding: 0.5rem;
+}
+
+.meal-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.5rem;
+  resize: none;
+  height: 4rem;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.meal-input:hover {
+  border-color: #d1d5db;
+}
+
+.meal-input:focus {
+  outline: none;
+  border-color: #fb923c;
+  box-shadow: 0 0 0 3px rgba(251, 146, 60, 0.1);
+}
+
+.meal-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Button Container */
+.button-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: white;
+  font-size: 0.875rem;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #f97316 0%, #f59e0b 100%);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #ea580c 0%, #d97706 100%);
+}
+
+.btn-secondary {
+  background: #6b7280;
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+}
+
+.btn-blue {
+  background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.btn-blue:hover {
+  background: linear-gradient(90deg, #2563eb 0%, #1d4ed8 100%);
+}
+
+.btn-green {
+  background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+}
+
+.btn-green:hover {
+  background: linear-gradient(90deg, #059669 0%, #047857 100%);
+}
+
+/* Info Section */
+.info-section {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.info-section h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+  margin: 0 0 1rem 0;
+}
+
+.info-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.info-grid p {
+  color: #6b7280;
+  margin: 0 0 0.5rem 0;
+}
+
+.info-grid strong {
+  color: #374151;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .menu-header h1 {
+    font-size: 2rem;
+  }
+
+  .header-subtitle {
+    font-size: 1rem;
+  }
+
+  .button-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+}
